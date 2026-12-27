@@ -1,0 +1,10 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:fitsSystemWindows="true" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent">
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="160dp" android:contentDescription="Photo"/>
+<TextView android:id="@+id/info" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:paddingVertical="16dp"/>
+<Button android:id="@+id/call" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Appeler"/>
+<Button android:id="@+id/map" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Voir sur la carte"/>
+<Button android:id="@+id/edit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Modifier"/>
+<Button android:id="@+id/delete" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Supprimer"/>
+</LinearLayout></ScrollView>
+</FrameLayout>

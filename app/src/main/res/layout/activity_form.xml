@@ -1,0 +1,13 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:fitsSystemWindows="true" android:background="@color/background" android:layout_width="match_parent" android:layout_height="match_parent">
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent"><LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+<ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="160dp" android:contentDescription="Photo"/>
+<Button android:id="@+id/take" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Prendre une photo"/>
+<EditText android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nom" android:inputType="textCapWords" android:minHeight="48dp"/>
+<EditText android:id="@+id/cuisine" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cuisine" android:inputType="textCapSentences" android:minHeight="48dp"/>
+<EditText android:id="@+id/phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Téléphone" android:inputType="phone" android:minHeight="48dp"/>
+<EditText android:id="@+id/address" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Adresse" android:inputType="textPostalAddress" android:minHeight="48dp"/>
+<Button android:id="@+id/locate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Utiliser ma position"/>
+<RatingBar android:id="@+id/rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:numStars="5" android:stepSize="0.5"/>
+<Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Enregistrer"/>
+</LinearLayout></ScrollView>
+</FrameLayout>
